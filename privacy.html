@@ -349,12 +349,12 @@ a:focus-visible,.btn:focus-visible,.buy:focus-visible,.navcta:focus-visible,summ
 </head><body>
 <a class="promo" href="/pricing">
   <span class="wrap"><span class="tag">15-day free trial</span>
-  Try the full ASVA free for 15 days, then from <b>Rs 5,999 a year</b>, WhatsApp messages included.
+  Try the full ASVA free for 15 days, then from <b>Rs 5,999 a year + GST</b>, WhatsApp messages included.
   <span class="go">See plans &rarr;</span></span></a>
 <header class="nav"><div class="wrap"><div class="row">
   <a class="logo" href="/"><span role="img" aria-label="ASVA" style="display:inline-flex;align-items:baseline;font-size:1.3em;line-height:1;letter-spacing:-.01em;text-transform:none">as<svg viewBox="-3 -11 84 86" aria-hidden="true" style="width:.6em;height:.62em;margin:0 .02em;position:relative;top:.05em"><path d="M8 14l26 50 36-62" fill="none" stroke="#F2B705" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/></svg>a</span></a>
   <nav class="navlinks" id="navlinks"><a class="hidem" href="/how-it-works">How it works</a><a class="hidem" href="/features">Features</a><a class="hidem" href="/pricing">Pricing</a><a class="hidem" href="/compare">Compare</a><a class="hidem" href="/free-report">Free report</a><a class="navcta" href="/download">Download ASVA</a></nav><button class="navtoggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navlinks"><span></span><span></span><span></span></button></div></div></header>
-<main><section class="sec"><div class="wrap"><div class="legal"><h1>Privacy Policy</h1><div class="upd">Last updated 21 August 2026</div>
+<main><section class="sec"><div class="wrap"><div class="legal"><h1>Privacy Policy</h1><div class="upd">Last updated 20 December 2026</div>
 <p><strong>ASVA is a collections assistant for shops that use TallyPrime.</strong> It runs on the
 shop owner's own computer, next to their Tally, and its only job is to help the shop get its
 outstanding payments back. This page explains, in plain words, exactly what data ASVA touches and
@@ -370,8 +370,9 @@ what it never touches. If anything here is unclear, email <a href="mailto:almmat
 <p><strong>ASVA only acts when</strong> a customer the shop already bills replies about a payment
 (for example "paid", or a payment screenshot). That is placed in the owner's Payments tab for the
 owner to review and confirm. Nothing is posted to Tally without the owner's confirmation.</p>
-<p><strong>The AI only ever looks at photos of bills and payment screenshots</strong>, to read the
-amount. It never reads any text message.</p></div>
+<p><strong>ASVA uses AI for two things on WhatsApp:</strong> to understand a customer's reply about a payment (typed, a voice
+note or a screenshot), and to read the amount on a bill or payment photo. Only these replies are sent to the AI, never the
+owner's own chats, groups, or messages from people who are not the shop's customers.</p></div>
 
 <h2>Who is responsible for the data</h2>
 <p>The shop is the owner of its customer and ledger data (the data fiduciary). ASVA acts only as a
@@ -398,6 +399,21 @@ time to opt out of reminders; that choice is respected until the customer opts b
 <h2>Sharing</h2>
 <p>ASVA does not sell customer data. Data is not shared with other shops or third parties, except the
 minimum needed to deliver a message (the WhatsApp delivery network) and to run the service securely.</p>
+
+<h2>Tally Voice (beta)</h2>
+<p>Tally Voice is a separate, optional download. It listens only while you hold its keys, or while you have switched on
+its always-on mode.</p>
+<ul>
+  <li><b>Your speech</b> goes through ASVA's server to Google's AI to be turned into words. ASVA does not keep the sound.</li>
+  <li><b>What we keep for your shop:</b> the words that were heard, what Tally Voice answered, how long each step took,
+      basic facts about the computer, errors, and a picture of the screen when a step in Tally fails. These can contain
+      party names, items and amounts.</li>
+  <li><b>What it learns:</b> the way you say your own party and item names, so a new computer does not start from zero.</li>
+  <li><b>Why:</b> to fix what went wrong at your counter and to make Tally Voice understand shops better. This is the
+      same on the free trial, the free tier and a paid plan. We do not sell it.</li>
+  <li><b>Your choice:</b> to stop sending this record, add <code>set VOICEDESK_SHIP_LOGS=0</code> to TallyVoice.bat, or
+      ask us to do it. Email us to have what is already kept deleted.</li>
+</ul>
 
 <h2>Retention and deletion</h2>
 <p>Generated bill PDFs are deleted after they are sent. A shop can ask us to delete its data at any

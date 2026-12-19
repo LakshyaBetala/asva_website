@@ -111,3 +111,9 @@ Distributors and wholesalers in India selling on credit with TallyPrime on Windo
 
 ## Who makes ASVA
 ASVA is a product of Almmatix (https://www.almmatix.in), a software agency in India. Founder: Lakshya Betala (https://www.almmatix.in/lakshya-betala).
+
+## Start free, and what stays free
+- A shop starts itself at https://app.tryasva.com/start: shop name, name and WhatsApp number give a setup code at once. No card.
+- The 15-day trial has everything, with 5 bills a day by voice.
+- After the trial these stay free: asking by voice for a party, bill, ledger, balance or stock, 3 bills a day by voice, and parties and dues on the phone. Bills and reminders to customers, salesmen and the rest of voice need a plan.
+- ASVA is one app: bills and reminders, replies and receipts, the owner's phone app, salesmen, and Tally Voice (beta), which types a spoken bill into TallyPrime.
