@@ -1,4 +1,4 @@
-# ASVA - Collect faster. Stop chasing.
+# ASVA: voice billing in TallyPrime and payment reminders.
 # Search engines and AI assistants are welcome to read and cite this site.
 
 User-agent: *

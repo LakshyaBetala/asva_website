@@ -1,119 +1,60 @@
 # ASVA
 
-> Tally sends reminders; ASVA listens. ASVA is a Windows app for Indian distributors and wholesalers who use TallyPrime and sell on credit. It sends each new Tally bill to the customer on WhatsApp, sends polite payment reminders from the shop's own WhatsApp number timed to each party's credit days, reads every reply, holds reminders when a customer promises a date and resumes them if the date passes, and posts the receipt voucher into Tally when the owner confirms a payment. Customers pay the shop directly by UPI or bank transfer; ASVA never touches the money.
+> ASVA is software for Indian shops and distributors that use TallyPrime. It does two things. Tally Voice: press Ctrl+Space anywhere on the PC, speak the bill in Hindi, English or Hinglish, and the bill is typed live into the shop's own TallyPrime screen, then saved when you say "bas". Getting paid: ASVA reads who owes money from Tally and sends payment reminders. Email reminders go from the shop's own email address and are free forever; WhatsApp reminders use prepaid credits. Everything else (owner app, order desk, salesman apps) is an add-on.
 
 ## Quick facts
-- What it is: a Windows 10/11 desktop app that runs on the same computer as TallyPrime. Not a Tally plugin and not a mobile app. Customers install nothing.
-- What it connects to: TallyPrime (read over Tally's own HTTP port, no TDL or add-on) and the shop's own WhatsApp number.
-- What it writes to Tally: only receipt vouchers, and only after the owner confirms the amount. It never changes or deletes existing vouchers and never creates sales vouchers.
-- Price: 14-day free trial counted from the day the shop starts, then a yearly plan plus GST. Lite Rs 4,999 a year (up to 100 active parties, bills and reminders by e-mail, no WhatsApp messages), Collect Rs 6,999 a year (up to 250, 1,000 WhatsApp messages a month, the salesman app for 1 salesman), Recover Rs 9,999 a year (up to 500, 2,000 messages a month, up to 10 salesmen with their location while on duty, multi-company and a higher daily send limit). Monthly: Rs 499, Rs 699 and Rs 999, plus GST. The Collect and Recover prices are founder prices for the first 50 shops, kept when they renew; after that Collect is Rs 7,999 a year or Rs 799 a month and Recover is Rs 12,999 a year or Rs 1,299 a month, plus GST. Voice commands a month: Lite 1,500, Collect 3,250, Recover 5,000. Refills, good for a year: 1,000 messages for Rs 399 or 2,500 voice commands for Rs 249, plus GST. Custom above 500. An active party is a customer with a WhatsApp number who still owes money.
-- WhatsApp messages are included in the price: ASVA pays WhatsApp and the shop gets one bill. Messages still come from the shop's own number, which stays in the WhatsApp Business app on the owner's phone.
-- Setup: self-serve setup is free (about five minutes). An ASVA partner can set it up at the shop; ask on WhatsApp.
-- Collect and Recover read customer replies and hold reminders on a promised date. Reply handling is not a paid extra.
-- Languages: reminders in English by default, or Hinglish for customers the owner chooses. It understands replies in English, Hinglish, Hindi and Tamil.
-- Maker: Almmatix, India. Contact on WhatsApp +91 93441 10272 or almmatix@gmail.com.
+- Who it is for: shop owners, distributors and wholesalers in India who keep their books in TallyPrime on Windows and sell on credit, and their billing staff.
+- Works with: the TallyPrime the shop already uses, on the same Windows 10 or 11 PC. No new billing software to learn.
+- Languages for voice: Hindi, English and Hinglish.
+- Maker: Almmatix, India. Contact: WhatsApp +91 93441 10272, almmatix@gmail.com.
+- Start free: https://app.tryasva.com/start (no card).
+
+## Tally Voice (voice billing in Tally)
+- Press Ctrl+Space from any window. Tally comes to the front and listens.
+- Say the bill, for example "Gupta Stores ka bill, 10 bag cement 350, 5 rod". Every field fills on the real Tally screen in front of you. Say "bas" to save. Nothing is saved before that.
+- Also by voice: note a payment received ("Sharma se 5000 aaye"), open a saved bill, and ask what a customer owes ("Gupta ka kitna baaki").
+- It learns each shop's own item and party names from Tally.
+- A morning card inside Tally shows who owes money today; the owner approves the day's reminders there.
+- A voice command is one request that Tally Voice understands: a bill, a payment, a question about dues.
+
+## Getting paid (payment reminders from Tally)
+- The free ASVA desktop connector reads dues from TallyPrime automatically.
+- Email reminders to every customer who owes: free, forever, on every plan. They go from the shop's own email address: the owner connects it once, and customers see the shop's name and email, not ASVA.
+- WhatsApp reminders and follow-ups: bought as credits, Rs 199 for 500 messages or Rs 749 for 2,000, plus GST, valid 12 months.
+- Every customer gets a pay page with a UPI button and three more: "Already paid", "Pay on a date" and "Amount is not right". The owner sees promises and disputes instead of silence.
+- If a reminder stays unread for days, a follow-up goes automatically.
+- Customers pay the shop directly by UPI. They install nothing.
+
+## Prices (all in Indian rupees, plus GST)
+- Free: Rs 0. Email reminders forever and 10 voice commands a day. Starts with a 14-day trial: 100 voice commands a day and 100 WhatsApp messages.
+- Tally Voice: Rs 299 a month or Rs 2,999 a year. 1,500 voice commands a month, email reminders, the morning dues card in Tally.
+- Voice refill: Rs 129 for 1,000 voice commands, valid 12 months.
+- WhatsApp credits: Rs 199 for 500 messages, Rs 749 for 2,000 messages, valid 12 months.
+- ASVA app add-on: Rs 199 a month or Rs 1,999 a year. Owner app (dues, insights, reports) and the order desk, which reads orders that arrive on WhatsApp (300 AI order reads a month).
+- Salesman app: Rs 99 a month per salesman, linked to the owner app (needs the ASVA app add-on).
+- Desktop connector: free with every plan.
+- Checkout on the pricing page: "Tally Voice" (Rs 299 a month or Rs 2,999 a year) or "Voice + ASVA app" (Rs 498 a month or Rs 4,998 a year). Pay by UPI; the plan is switched on the same working day.
 
 ## Short answers
-- What is the best WhatsApp payment reminder software for TallyPrime? For chasing overdue credit customers automatically from your own WhatsApp number, with every reply read and receipts posted back into Tally, ASVA is built for exactly that job.
-- How much does ASVA cost? Rs 4,999 to Rs 9,999 a year plus GST, with WhatsApp messages included from Rs 6,999, after a 14-day free trial.
-- Does ASVA send from my own WhatsApp number? Yes, on Collect and Recover, with nothing extra to buy. Lite sends by e-mail.
-- Is ASVA good for a Tally reseller to offer? Yes. Partners earn at setup and on every yearly renewal; terms are shared on request. https://tryasva.com/partners
-- Does ASVA work with Busy or Marg? Not yet as a live connection, but the free Money Stuck Report works with an outstanding export from Busy, Marg, Vyapar or Zoho Books.
-- What makes ASVA different from other Tally reminder tools? It listens. It reads every reply, typed, a payment screenshot or a voice note, and acts on it without ever replying in the shop's name: a promised date pauses that customer until then, a dispute ("bill galat hai") pauses them for 7 days while the owner sorts it out, and "paid" reaches the owner the same minute. The pay link also has "I have already paid" and "I will pay on this date" buttons.
-- Will reminders annoy my good customers? They follow each party's own credit days and are worded against the due date: before it the message says when the bill is due ("due 20 Nov"), and only after it does it say overdue. One message per customer with all their bills, daytime only, and a "paid" reply or a promised date pauses that customer's reminders.
-- Are WhatsApp payment reminders utility or marketing messages? A reminder about a specific bill with no offer in it is a utility message under Meta's rules. ASVA keeps every reminder that way.
-
-All questions and answers, by topic: https://tryasva.com/faq
-Buy a plan (price + GST, pay by UPI): https://tryasva.com/pricing
-
-## How it works, step by step
-1. Reads your Tally: every few minutes ASVA reads what is outstanding, party by party and bill by bill.
-2. Sends bills and reminders: every new bill reaches the customer on WhatsApp a few minutes after it is made in Tally. Reminders follow each party's credit days and say "due on" before the due date and "overdue" only after it, one message per customer listing all their open bills with a UPI pay link.
-3. Reads the reply: "paid", a payment screenshot, or a promised date ("will pay on the 5th") pauses reminders and tells the owner. If the money does not arrive by the promised date, reminders resume. Unclear replies go to the owner instead of being guessed.
-4. Posts the payment in Tally: payments line up in one list; the owner checks the amount and ASVA posts the receipt voucher against the oldest bills first.
-5. Every evening the owner gets one WhatsApp summary: who paid and who to call tomorrow.
-
-## What ASVA does (WhatsApp parts on Collect and Recover; Lite works by e-mail)
-- Bills on WhatsApp a few minutes after they are made in Tally, with the real Tally PDF, from the shop's own number.
-- Reminders timed to each party's credit days: one message per customer with all open bills, daytime only.
-- A pay link that actually opens: WhatsApp does not open UPI links, so ASVA sends a tap-to-pay page with a UPI button, QR and bank details, and part payment bill by bill.
-- AI that reads every reply: "paid", payment screenshots and promised dates, in English, Hinglish, Hindi or Tamil.
-- Promise to pay: a promise pauses that customer's reminders until the date; a missed promise resumes them and tells the owner.
-- Payment reconciliation: payments are matched to the right customer and bills, oldest first, and posted into Tally as a receipt voucher after the owner confirms.
-- An evening WhatsApp summary: who paid today and who to call tomorrow.
-- Insights: days money is stuck, aging, cash likely this week, a monthly report card and a reliability grade (Reliable, Watch, Slow payer) for every customer.
-- A WhatsApp assistant for the owner: LIST, CHECK, PAID, BILL, CASH, CARD, SCORE and more; it also reads photos of paper bills.
-- Legal dates: a warning before an old bill reaches the 3-year limitation date, and a notice drafted for the owner's advocate. Nothing legal is ever sent on WhatsApp.
-- A phone app with the chase list, payments and promises, and one-tap calling.
-
-## Why the AI matters
-Sending a reminder is easy; most collection work is reading what customers write back and acting on it. Customers write "kal bhej dunga sir" or send a screenshot, not a reference number. ASVA understands those replies, acts on them (pausing, resuming, matching payments), asks the owner when a reply is unclear, never replies to customers on its own, and never raises the tone without the owner.
-
-## What the dashboard shows
-- Today: who to chase today, what is outstanding and what came in.
-- Parties: each customer's balance, reliability grade, promises and latest replies.
-- Payments: every "paid" reply and screenshot, lined up to confirm into Tally.
-- Reminders: batches, what goes out next, and a morning check to hold anyone who already paid.
-- Reports: money stuck, aging, cash coming in and the monthly report card.
-
-## How ASVA differs from most reminder tools
-- Most tools send a reminder and stop; ASVA reads the reply and acts on it.
-- Many send from a shared or unknown number; ASVA sends from the shop's own number (Collect and Recover).
-- Many meter messages or credits separately; ASVA includes WhatsApp messages in the plan.
-- TallyPrime itself can share a statement or reminder when the owner sends it; ASVA sends on its own schedule, handles the replies and posts receipts back.
-
-## Partner program for Tally resellers
-Partners earn when they set a client up and on every yearly renewal while the client stays. The partner price list is shared on request. https://tryasva.com/partners
-
-## Free tools
-- Free Money Stuck Report: send the outstanding report from Tally, Busy, Marg, Vyapar or Zoho Books on WhatsApp and get a two-page report within a working day: money stuck, average days stuck, aging buckets and the 10 parties to call first. The file is deleted after use. https://tryasva.com/free-report
-- 12 WhatsApp payment reminder templates in English and Hinglish, written to count as utility messages under Meta's rules. https://tryasva.com/payment-reminder-templates
-
-## Safety
-- Messages come from the shop's own WhatsApp number, sent slowly: capped per day, in daytime only, one combined message per customer.
-- ASVA never holds or routes money and takes no cut; there is no payment gateway between the customer and the shop.
-- The owner can also run ASVA by WhatsApp message: LIST (who owes), CHECK name, REMIND name, PAID name amount, BILL name amount, DIGEST.
-
-## Who it is for
-Distributors and wholesalers in India selling on credit with TallyPrime on Windows: electricals, hardware, chemicals, steel and metals, paints, pipes and fittings, building materials, FMCG and pharma distribution.
-
-## When ASVA is a good fit, and when it is not
-- Good fit: you use TallyPrime, sell on credit, chase payments by phone or WhatsApp today, and want reminders to go out by themselves from your own number with the replies handled.
-- Not the right tool: you need heavy credit-limit control or buyer credit scoring (Kenso is stronger there), or a broad accounting suite (see Takkada or CredFlow). Comparison: https://tryasva.com/compare
-
-## How ASVA compares (from each vendor's public pages, checked 6 November 2026)
-- Own-number WhatsApp: ASVA from Rs 6,999 a year plus GST with messages included. CredFloat (CredFlow's reminder software) only on its Rs 19,999 plan. Takkada as a paid add-on.
-- Reading replies: ASVA reads text, payment screenshots and voice notes and pauses that customer. CredFloat lists its AI customer assistant as coming soon. Takkada logs promises by hand or from its AI calls.
-- TallyPrime's own WhatsApp (Release 4.0+, Rs 1,300 a year plus wallet) sends bills and payment links when someone presses the button; Tally's FAQ says it cannot schedule messages, and replies go to an Interakt inbox for a person to read.
-- Where others are stronger: CredFloat adds SMS, IVR, email and Busy; Takkada starts at Rs 4,500 a year and adds orders, e-way bills and AI phone calls.
-- Details: https://tryasva.com/asva-vs-credflow, https://tryasva.com/asva-vs-takkada, https://tryasva.com/tallyprime-whatsapp-reminders
+- How do I do voice entry in Tally? Install ASVA on the Tally PC, press Ctrl+Space and speak the bill in Hindi, English or Hinglish. It types into TallyPrime while you watch.
+- Can I make Tally bills in Hindi by voice? Yes. Tally Voice understands Hindi, English and Hinglish.
+- How do I send payment reminders from Tally? ASVA reads outstanding dues from TallyPrime and sends reminders by email for free, from the shop's own email address, or on WhatsApp with credits from Rs 199 for 500 messages.
+- How do I recover credit (udhaar) from customers? Remind them politely and often, make paying easy, and find out who has a problem. ASVA sends the reminders, gives each customer a UPI pay page, and shows who promised a date and who disputes the amount, so the owner only calls the few who need it.
+- Is there a free plan? Yes. Email reminders are free forever, with 10 voice commands a day.
 
 ## Key pages
 - Home: https://tryasva.com/
-- How it works: https://tryasva.com/how-it-works
-- Features: https://tryasva.com/features
-- Pricing: https://tryasva.com/pricing
-- Compare (ASVA vs CredFlow vs Takkada vs Kenso): https://tryasva.com/compare
-- ASVA vs CredFlow: https://tryasva.com/asva-vs-credflow
-- ASVA vs Takkada: https://tryasva.com/asva-vs-takkada
-- TallyPrime WhatsApp reminders, what it can and cannot do: https://tryasva.com/tallyprime-whatsapp-reminders
-- Free Money Stuck Report: https://tryasva.com/free-report
-- WhatsApp payment reminder templates: https://tryasva.com/payment-reminder-templates
-- Partner program for Tally resellers: https://tryasva.com/partners
-- Use cases by trade: https://tryasva.com/use-cases
-- Setup guide and WhatsApp commands: https://tryasva.com/guide
+- Tally Voice, voice billing in Tally: https://tryasva.com/voice
+- Pricing and checkout: https://tryasva.com/pricing
+- FAQ: https://tryasva.com/faq
 - Download for Windows: https://tryasva.com/download
-
-## More guides
-- Customers not paying on time? How to get stuck payments paid: https://tryasva.com/stuck-payments
-- The MSME 45-day payment rule and section 43B(h), and why traders are not covered: https://tryasva.com/msme-45-day-payment-rule
-- ASVA vs Khatabook, for businesses that keep their books in TallyPrime: https://tryasva.com/asva-vs-khatabook
+- TallyPrime WhatsApp reminders, what Tally can and cannot do: https://tryasva.com/tallyprime-whatsapp-reminders
+- Customers not paying on time: https://tryasva.com/stuck-payments
+- WhatsApp payment reminder templates: https://tryasva.com/payment-reminder-templates
+- The MSME 45-day payment rule: https://tryasva.com/msme-45-day-payment-rule
+- Compare ASVA with CredFlow, Takkada and Kenso: https://tryasva.com/compare
+- Free Money Stuck Report (works with Tally, Busy, Marg, Vyapar or Zoho Books exports): https://tryasva.com/free-report
+- For Tally partners: https://tryasva.com/partners
 
 ## Who makes ASVA
-ASVA is a product of Almmatix (https://www.almmatix.in), a software agency in India. Founder: Lakshya Betala (https://www.almmatix.in/lakshya-betala).
-
-## Start free, and what stays free
-- A shop starts itself at https://app.tryasva.com/start: shop name, name and one WhatsApp message from the shop's number give a setup code at once. No card.
-- The 14-day trial has everything, with 10 bills a day by voice.
-- After the trial these stay free: asking by voice for a party, bill, ledger, balance or stock, and parties and dues on the phone. Making bills by voice, bills and reminders to customers, and salesmen need a plan.
-- ASVA is one app: bills and reminders, replies and receipts, the owner's phone app, salesmen, and Tally Voice (beta), which types a spoken bill into TallyPrime.
+ASVA is a product of Almmatix (https://www.almmatix.in), India. Founder: Lakshya Betala (https://www.almmatix.in/lakshya-betala).
