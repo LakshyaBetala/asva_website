@@ -1,6 +1,6 @@
 # ASVA
 
-> ASVA is software for Indian shops and distributors that use TallyPrime. It does two things. Tally Voice: press Ctrl+Space anywhere on the PC, speak the bill in Hindi, English or Hinglish, and the bill is typed live into the shop's own TallyPrime screen, then saved when you say "bas". Getting paid: ASVA reads who owes money from Tally and sends payment reminders. Email reminders go from the shop's own email address and are free forever; WhatsApp reminders use prepaid credits. Everything else (owner app, order desk, salesman apps) is an add-on.
+> ASVA is software for Indian shops and distributors that use TallyPrime. It does two things. Tally Voice: press Ctrl+Space anywhere on the PC, speak the bill in Hindi, English or Hinglish, and the bill is typed live into the shop's own TallyPrime screen, then saved when you say "bas". Getting paid: ASVA reads who owes money from Tally and sends payment reminders. Email reminders go from the shop's own email address and are free forever; WhatsApp reminders use prepaid credits. Everything else (the ASVA app on the owner's phone, salesman apps) is an add-on.
 
 ## Quick facts
 - Who it is for: shop owners, distributors and wholesalers in India who keep their books in TallyPrime on Windows and sell on credit, and their billing staff.
@@ -11,27 +11,27 @@
 
 ## Tally Voice (voice billing in Tally)
 - Press Ctrl+Space from any window. Tally comes to the front and listens.
-- Say the bill, for example "Gupta Stores ka bill, 10 bag cement 350, 5 rod". Every field fills on the real Tally screen in front of you. Say "bas" to save. Nothing is saved before that.
+- Say the bill, for example "Gupta Stores ka bill, 10 pankhe 1200 ke". Every field fills on the real Tally screen in front of you. Say "bas" to save. Nothing is saved before that.
 - Also by voice: note a payment received ("Sharma se 5000 aaye"), open a saved bill, and ask what a customer owes ("Gupta ka kitna baaki").
-- It learns each shop's own item and party names from Tally.
-- A morning card inside Tally shows who owes money today; the owner approves the day's reminders there.
+- It reads each shop's own item and party names from Tally.
 - A voice command is one request that Tally Voice understands: a bill, a payment, a question about dues.
 
 ## Getting paid (payment reminders from Tally)
 - The free ASVA desktop connector reads dues from TallyPrime automatically.
 - Email reminders to every customer who owes: free, forever, on every plan. They go from the shop's own email address: the owner connects it once, and customers see the shop's name and email, not ASVA.
 - WhatsApp reminders and follow-ups: bought as credits, Rs 199 for 500 messages or Rs 749 for 2,000, plus GST, valid 12 months.
+- The owner approves reminders before they go.
 - Every customer gets a pay page with a UPI button and three more: "Already paid", "Pay on a date" and "Amount is not right". The owner sees promises and disputes instead of silence.
 - If a reminder stays unread for days, a follow-up goes automatically.
 - Customers pay the shop directly by UPI. They install nothing.
 
-## Prices (all in Indian rupees, plus GST)
-- Free: Rs 0. Email reminders forever and 10 voice commands a day. Starts with a 14-day trial: 100 voice commands a day and 100 WhatsApp messages.
-- Tally Voice: Rs 299 a month or Rs 2,999 a year. 1,500 voice commands a month, email reminders, the morning dues card in Tally.
+## Prices (all in Indian rupees, plus GST; live list: https://app.tryasva.com/api/prices)
+- Free: Rs 0. Email reminders forever and 10 voice commands a day. Every account starts with a 14-day trial.
+- Tally Voice: Rs 299 a month or Rs 2,999 a year. 1,500 voice commands a month and email reminders.
 - Voice refill: Rs 129 for 1,000 voice commands, valid 12 months.
 - WhatsApp credits: Rs 199 for 500 messages, Rs 749 for 2,000 messages, valid 12 months.
-- ASVA app add-on: Rs 199 a month or Rs 1,999 a year. Owner app (dues, insights, reports) and the order desk, which reads orders that arrive on WhatsApp (300 AI order reads a month).
-- Salesman app: Rs 99 a month per salesman, linked to the owner app (needs the ASVA app add-on).
+- Voice + ASVA app: Rs 498 a month or Rs 4,998 a year. Tally Voice plus the ASVA app on the owner's phone: dues, today's sales and who to chase.
+- Salesman app: Rs 99 a month per salesman, linked to the owner's ASVA app.
 - Desktop connector: free with every plan.
 - Checkout on the pricing page: "Tally Voice" (Rs 299 a month or Rs 2,999 a year) or "Voice + ASVA app" (Rs 498 a month or Rs 4,998 a year). Pay by UPI; the plan is switched on the same working day.
 

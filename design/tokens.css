@@ -1,0 +1,88 @@
+/* ASVA identity tokens. Framework-free: link this file first on any ASVA surface
+   (website, desktop app, phone app, salesman app). Rules for using them: design/IDENTITY.md */
+
+@font-face {
+  font-family: "Anek";
+  src: url("/assets/fonts/anek-latin-75-100.woff2") format("woff2");
+  font-weight: 400 800;
+  font-stretch: 75% 100%;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Plex Mono";
+  src: url("/assets/fonts/plex-mono-400.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Plex Mono";
+  src: url("/assets/fonts/plex-mono-500.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+
+:root {
+  /* colour: ledger paper, counter-night green, and haldi for anything spoken */
+  --paper: #F4F5F0;      /* ground */
+  --paper-2: #E8EBE3;    /* second ground: alternate bands, table heads */
+  --sheet: #FFFFFF;      /* the Tally screen, inputs */
+  --ink: #0E1A14;        /* text, primary buttons */
+  --ink-2: #47554D;      /* secondary text, AA on paper and sheet */
+  --line: #D3D9D0;       /* hairlines on paper */
+  --line-2: #A9B4AB;     /* input borders, strong rules */
+  --night: #14201B;      /* dark ground: app icon tile, footer, Tally title bar */
+  --night-2: #1D2C25;    /* raised surface on night */
+  --night-ink: #EEF1EA;  /* text on night */
+  --night-ink-2: #A9B6AD;/* secondary text on night */
+  --night-line: #2E3E36; /* hairlines on night */
+  --haldi: #F2B705;      /* signature: voice, the spoken word, the yes tick. Never text on paper */
+  --haldi-wash: #FCEBB0; /* a field that just filled */
+  --good: #1E6B43;       /* paid, saved (text on paper, AA) */
+  --bad: #A4271F;        /* errors, disputes (text on paper, AA) */
+
+  /* type */
+  --f-sans: "Anek", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --f-mono: "Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --stretch-display: 75%;  /* signboard condensed, for display only */
+  --stretch-text: 100%;
+
+  --t-poster: clamp(7.5rem, 3rem + 16vw, 15rem);
+  --t-1: clamp(3.5rem, 2rem + 5vw, 6.75rem);
+  --t-2: clamp(2.375rem, 1.6rem + 2.8vw, 4.25rem);
+  --t-3: clamp(1.375rem, 1.2rem + 0.6vw, 1.75rem);
+  --t-say: clamp(1.5rem, 1.15rem + 1.2vw, 2.25rem);
+  --t-lede: clamp(1.125rem, 1.04rem + 0.35vw, 1.375rem);
+  --t-body: 1.0625rem;
+  --t-small: 0.9375rem;
+  --t-micro: 0.8125rem;
+
+  --lh-display: 0.92;
+  --lh-head: 1.05;
+  --lh-body: 1.55;
+  --track-display: -0.012em;
+  --track-head: -0.008em;
+
+  /* space: 4 px base */
+  --s-1: 4px;  --s-2: 8px;  --s-3: 12px; --s-4: 16px; --s-5: 24px;
+  --s-6: 32px; --s-7: 48px; --s-8: 64px; --s-9: 96px; --s-10: 144px;
+  --gutter: clamp(16px, 2.4vw, 32px);
+  --max: 1320px;
+  --measure: 38rem;
+
+  /* shape: one small radius for controls, one for screens */
+  --r: 6px;
+  --r-screen: 12px;
+  --keycap-edge: inset 0 -3px 0 var(--line-2);
+  --shadow-screen: 0 1px 0 rgba(14, 26, 20, .06), 0 24px 48px -28px rgba(14, 26, 20, .45);
+
+  /* motion: things are written left to right, like a marker or a carriage */
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --ease-io: cubic-bezier(.6, 0, .2, 1);
+  --d-1: 140ms;   /* press, focus */
+  --d-2: 280ms;   /* hover sweeps */
+  --d-3: 560ms;   /* field fills, tick draw */
+
+  /* focus */
+  --focus: 0 0 0 2px var(--paper), 0 0 0 4px var(--ink);
+  --focus-night: 0 0 0 2px var(--night), 0 0 0 4px var(--haldi);
+}
