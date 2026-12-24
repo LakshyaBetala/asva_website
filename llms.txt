@@ -28,7 +28,7 @@
 ## Prices (all in Indian rupees, plus GST; live list: https://app.tryasva.com/api/prices)
 - Free: Rs 0. Email reminders forever and 10 voice commands a day. Every account starts with a 14-day trial.
 - Tally Voice: Rs 299 a month or Rs 2,999 a year. 1,500 voice commands a month and email reminders.
-- Voice refill: Rs 129 for 1,000 voice commands, valid 12 months.
+- Voice refill: Rs 159 for 1,000 voice commands, valid 12 months.
 - WhatsApp credits: Rs 199 for 500 messages, Rs 749 for 2,000 messages, valid 12 months.
 - Voice + ASVA app: Rs 498 a month or Rs 4,998 a year. Tally Voice plus the ASVA app on the owner's phone: dues, today's sales and who to chase.
 - Salesman app: Rs 99 a month per salesman, linked to the owner's ASVA app.

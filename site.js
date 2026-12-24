@@ -149,7 +149,7 @@
   }
 
   /* ---------- prices: static numbers in the HTML, replaced by https://app.tryasva.com/api/prices ---------- */
-  var PR = { starter: { m: 299, y: 2999 }, growth: { m: 498, y: 4998 }, addon: { m: 199, y: 1999 }, voice: 129, messages: 199, messages_2000: 749, salesman: 99 };
+  var PR = { starter: { m: 299, y: 2999 }, growth: { m: 498, y: 4998 }, addon: { m: 199, y: 1999 }, voice: 159, messages: 199, messages_2000: 749, salesman: 99 };
   function paint() {
     $$('[data-price]').forEach(function (el) {
       var g = el.closest('[data-period]'), k = el.dataset.price.split('.'), v = PR[k[0]];
