@@ -22,33 +22,36 @@
 }
 
 :root {
-  /* colour: ledger paper, counter-night green, and haldi for anything spoken */
-  --paper: #F4F5F0;      /* ground */
-  --paper-2: #E8EBE3;    /* second ground: alternate bands, table heads */
-  --sheet: #FFFFFF;      /* the Tally screen, inputs */
-  --ink: #0E1A14;        /* text, primary buttons */
-  --ink-2: #47554D;      /* secondary text, AA on paper and sheet */
-  --line: #D3D9D0;       /* hairlines on paper */
-  --line-2: #A9B4AB;     /* input borders, strong rules */
-  --night: #14201B;      /* dark ground: app icon tile, footer, Tally title bar */
-  --night-2: #1D2C25;    /* raised surface on night */
-  --night-ink: #EEF1EA;  /* text on night */
-  --night-ink-2: #A9B6AD;/* secondary text on night */
-  --night-line: #2E3E36; /* hairlines on night */
+  /* colour: the counter at night, leaf green, and haldi for anything spoken */
+  --paper: #101814;      /* ground */
+  --paper-2: #0B120E;    /* second ground: alternate bands, table heads */
+  --sheet: #17221C;      /* the Tally screen, inputs */
+  --ink: #E8EFEA;        /* text, primary buttons */
+  --ink-2: #A3B5AA;      /* secondary text, AA on paper and sheet */
+  --line: rgba(232, 239, 234, .11);       /* hairlines on paper */
+  --line-2: rgba(232, 239, 234, .24);     /* input borders, strong rules */
+  --night: #0B120E;      /* dark ground: app icon tile, footer, Tally title bar */
+  --night-2: #17221C;    /* raised surface on night */
+  --night-ink: #E8EFEA;  /* text on night */
+  --night-ink-2: #A3B5AA;/* secondary text on night */
+  --night-line: rgba(232, 239, 234, .11); /* hairlines on night */
+  --leaf: #7FD6A8;       /* second voice of the page: labels, the quiet half of a headline */
+  --cream: #F7F5EF;      /* paper objects lying on the dark page */
+  --cream-ink: #14201B;
   --haldi: #F2B705;      /* signature: voice, the spoken word, the yes tick. Never text on paper */
   --haldi-wash: #FCEBB0; /* a field that just filled */
-  --good: #1E6B43;       /* paid, saved (text on paper, AA) */
-  --bad: #A4271F;        /* errors, disputes (text on paper, AA) */
+  --good: #7FD6A8;       /* paid, saved (text on paper, AA) */
+  --bad: #FF9E95;        /* errors, disputes (text on paper, AA) */
 
   /* type */
   --f-sans: "Anek", "Segoe UI", system-ui, -apple-system, sans-serif;
-  --f-mono: "Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
-  --stretch-display: 75%;  /* signboard condensed, for display only */
+  --f-mono: "Geist Mono", "Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --stretch-display: 88%;  /* signboard condensed, for display only */
   --stretch-text: 100%;
 
   --t-poster: clamp(7.5rem, 3rem + 16vw, 15rem);
-  --t-1: clamp(3.5rem, 2rem + 5vw, 6.75rem);
-  --t-2: clamp(2.375rem, 1.6rem + 2.8vw, 4.25rem);
+  --t-1: clamp(2.75rem, 1.6rem + 3.8vw, 5.25rem);
+  --t-2: clamp(2.375rem, 1.5rem + 2.6vw, 4rem);
   --t-3: clamp(1.375rem, 1.2rem + 0.6vw, 1.75rem);
   --t-say: clamp(1.5rem, 1.15rem + 1.2vw, 2.25rem);
   --t-lede: clamp(1.125rem, 1.04rem + 0.35vw, 1.375rem);
@@ -59,19 +62,19 @@
   --lh-display: 0.92;
   --lh-head: 1.05;
   --lh-body: 1.55;
-  --track-display: -0.012em;
-  --track-head: -0.008em;
+  --track-display: -0.032em;
+  --track-head: -0.028em;
 
   /* space: 4 px base */
   --s-1: 4px;  --s-2: 8px;  --s-3: 12px; --s-4: 16px; --s-5: 24px;
   --s-6: 32px; --s-7: 48px; --s-8: 64px; --s-9: 96px; --s-10: 144px;
-  --gutter: clamp(16px, 2.4vw, 32px);
-  --max: 1320px;
+  --gutter: clamp(20px, 4.4vw, 64px);
+  --max: 1440px;
   --measure: 38rem;
 
   /* shape: one small radius for controls, one for screens */
-  --r: 6px;
-  --r-screen: 12px;
+  --r: 12px;
+  --r-screen: 20px;
   --keycap-edge: inset 0 -3px 0 var(--line-2);
   --shadow-screen: 0 1px 0 rgba(14, 26, 20, .06), 0 24px 48px -28px rgba(14, 26, 20, .45);
 

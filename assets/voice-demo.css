@@ -1,0 +1,84 @@
+/* The voice sample: what is said, and the Tally screen filling in. Used by the home page and /voice.
+   Carries its own values, so it looks the same whichever stylesheet the page has. */
+@font-face { font-family: "Anek"; src: url("/assets/fonts/anek-latin-75-100.woff2") format("woff2"); font-weight: 400 800; font-stretch: 75% 100%; font-display: swap; }
+.vdemo { --f-sans: "Anek", "Segoe UI", system-ui, sans-serif; --f-mono: "Geist Mono", ui-monospace, Consolas, monospace; --haldi: #F2B705; --haldi-wash: #FCEBB0;
+  --ink: #E8EFEA; --ink-2: #A3B5AA; --line: rgba(232,239,234,.11); --line-2: rgba(232,239,234,.24); --sheet: #17221C; --paper: #101814; --night: #14201B; --night-ink: #F7F5EF; --night-ink-2: #A3B5AA;
+  --s-2: 8px; --s-3: 12px; --s-4: 16px; --r: 8px; --r-screen: 20px; --t-micro: 13px; --t-say: clamp(1.75rem, 1.2rem + 1.9vw, 2.75rem); --keycap-edge: inset 0 -3px 0 var(--line-2);
+  --shadow-screen: 0 40px 80px -30px rgba(0,0,0,.6); --ease: cubic-bezier(.22,.8,.2,1); --ease-io: cubic-bezier(.6,0,.2,1); --d-1: 140ms; --d-2: 280ms; --d-3: 560ms; }
+.vdemo .tally { --ink: #14201B; --ink-2: #4E5F55; --line: #DDD8CB; --paper: #F7F5EF; --sheet: #FBFAF6; color: var(--ink); }
+.vdemo .sr { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.vdemo p { margin: 0; }
+.vdemo .keycap { display: inline-flex; align-items: center; justify-content: center; min-width: 2.2em; padding: .12em .5em .2em; margin: 0 .08em;
+  border: 1px solid var(--line-2); border-radius: var(--r); background: var(--sheet); box-shadow: var(--keycap-edge);
+  font: 500 .82em/1.2 var(--f-mono); color: var(--ink); vertical-align: .08em; white-space: nowrap; }
+
+/* the stage: what you say on top, what Tally types below, driven by one step counter */
+.vdemo { display: grid; gap: var(--s-4); }
+.say { display: grid; gap: var(--s-3); }
+.say-head { display: flex; align-items: center; gap: var(--s-3); font-size: var(--t-micro); color: var(--ink-2); font-weight: 500; }
+.say-head .keycap { font-size: 13px; transition: transform var(--d-1), box-shadow var(--d-1); }
+.vdemo.down .say-head .keycap { transform: translateY(2px); box-shadow: inset 0 -1px 0 var(--line-2); }
+.level { display: inline-flex; align-items: center; gap: 3px; height: 18px; margin-left: auto; opacity: 0; transition: opacity var(--d-2); }
+.vdemo.live .level { opacity: 1; }
+.level i { width: 3px; height: 100%; border-radius: 2px; background: var(--line-2); transform: scaleY(.25); }
+.vdemo.live .level i { background: var(--haldi); animation: level .9s var(--ease-io) infinite alternate; }
+.vdemo.live .level i:nth-child(2) { animation-delay: -.3s; } .vdemo.live .level i:nth-child(3) { animation-delay: -.6s; }
+.vdemo.live .level i:nth-child(4) { animation-delay: -.15s; } .vdemo.live .level i:nth-child(5) { animation-delay: -.45s; }
+@keyframes level { from { transform: scaleY(.2); } to { transform: scaleY(1); } }
+.say-text { min-height: 2.45em; font-stretch: 82%; font-weight: 600; font-size: var(--t-say); line-height: 1.2; letter-spacing: -0.01em; text-wrap: pretty; }
+.say-text .w { color: var(--haldi); transition: color var(--d-2); }
+.vdemo.playing .say-text .w { color: #5F7267; }
+.vdemo.playing .say-text .w.on { color: var(--haldi); }
+
+.tally { border-radius: var(--r-screen); background: var(--sheet); box-shadow: var(--shadow-screen); border: 1px solid var(--line); overflow: hidden;
+  font-family: var(--f-mono); font-size: 14px; line-height: 1.4; }
+.tally-top { display: flex; gap: var(--s-4); align-items: center; padding: 11px 16px; background: var(--night); color: var(--night-ink-2); font-size: 13px; }
+.tally-top b { color: var(--night-ink); font-weight: 500; }
+.tally-top span:last-child { margin-left: auto; }
+.tally-body { padding: 14px 16px 10px; }
+.tally-fields { display: grid; align-content: start; gap: 4px; margin-bottom: 12px; }
+.tally-field { display: grid; grid-template-columns: 9.5em 1fr; gap: 12px; align-items: baseline; }
+.tally-field span { color: var(--ink-2); }
+.tally-field b { font-weight: 500; min-height: 1.4em; padding: 1px 6px; margin-left: -6px; border-radius: 3px; transition: background-color var(--d-3); }
+.tally table { width: 100%; border-collapse: collapse; table-layout: fixed; font-variant-numeric: tabular-nums; }
+.tally th { padding: 6px 0; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); text-align: left; font-weight: 500; font-size: 12px; color: var(--ink-2); }
+.tally th:first-child { width: 42%; }
+.tally td { height: 32px; padding: 0; border-bottom: 1px dashed var(--line); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tally th:not(:first-child), .tally td:not(:first-child) { text-align: right; }
+.tally td span { padding: 2px 4px; margin: 0 -4px; border-radius: 3px; transition: background-color var(--d-3); }
+.tally-total { display: flex; justify-content: space-between; padding: 10px 0 4px; border-bottom: 3px double var(--ink); font-weight: 500; }
+.tally-total b { font-weight: 500; padding: 0 4px; margin-right: -4px; border-radius: 3px; min-width: 6em; min-height: 1.4em; text-align: right; transition: background-color var(--d-3); }
+.tally .fill { background: var(--haldi-wash); }
+.tally-status { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 10px 16px; border-top: 1px solid var(--line); background: var(--paper);
+  font-family: var(--f-sans); font-size: 15px; font-weight: 500; color: var(--ink-2); }
+.tally-status svg { width: 22px; height: 22px; flex: none; }
+.tally-status path { stroke-dasharray: 40; stroke-dashoffset: 0; transition: stroke-dashoffset var(--d-3) var(--ease); }
+.tally-status:not(.saved) path { stroke-dashoffset: 40; }
+.tally-status.saved { color: var(--ink); }
+.caret { display: inline-block; width: .5em; height: 1.05em; margin-left: 1px; vertical-align: -.18em; background: var(--ink); animation: caret 1s steps(1) infinite; }
+@keyframes caret { 50% { opacity: 0; } }
+
+.stage-tabs { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2); }
+.stage-tabs button { min-height: 44px; padding: 8px 14px; border: 1px solid var(--line-2); border-radius: var(--r); background: transparent; cursor: pointer;
+  font-size: 15px; font-weight: 500; transition: background-color var(--d-1), border-color var(--d-1); }
+.stage-tabs button:hover { border-color: var(--ink); background: var(--sheet); }
+.stage-tabs button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.stage-tabs .micro { margin-left: auto; }
+@media (max-width: 560px) {
+  .tally { font-size: 11px; }
+  .tally td + td, .tally th + th { padding-left: 6px; }
+  .tally-top span:last-child { display: none; }
+  .tally-body { padding: 12px 12px 8px; }
+  .tally-top { padding: 10px 12px; font-size: 12px; gap: 10px; }
+  .tally-field { grid-template-columns: auto 1fr; gap: 12px; }
+  .tally th { font-size: 11px; }
+  .tally th:first-child { width: 37%; }
+  .tally-status { padding: 10px 12px; font-size: 14px; }
+  .stage-tabs button { padding: 8px 11px; font-size: 14px; }
+  .stage-tabs .micro { margin-left: 0; width: 100%; }
+}
+
+.vdemo .micro { font-size: 13px; color: var(--ink-2); }
+.vdemo .stage-tabs button { border-radius: 999px; }
+@media (max-width: 560px) { .vdemo .tally { font-size: 10.5px; } .vdemo .tally th:first-child { width: 34%; } .vdemo .tally td, .vdemo .tally th { letter-spacing: -.03em; } }
+.vdemo .tally { --bad: #B3261E; }

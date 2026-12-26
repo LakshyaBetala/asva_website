@@ -1,5 +1,7 @@
 # ASVA identity
 
+> **Website, 26 Dec 2026:** the site is back on its earlier look: dark green page (`--paper` #101814), leaf green and haldi accents, cream paper objects, pill buttons, Anek 800 headlines, Geist Mono for figures. `tokens.css` holds these values. Where the notes below describe a light page, square buttons or the marker stroke, this note wins for the website.
+
 One rule runs everything: **what is spoken is marked in haldi gold; what Tally writes is set in mono on ruled lines.** The owner talks, the register gets written. The yes tick is the moment they meet.
 
 Tokens: `design/tokens.css` (plain CSS variables and `@font-face`, no framework). Link it first on every surface: website, desktop app, phone app, salesman app.

@@ -38,7 +38,7 @@
     }
   };
 
-  var stage = $('.stage');
+  var stage = $('[data-stage]');
   if (stage) {
     var said = $('.say-text', stage), status = $('.tally-status', stage), statusText = $('.tally-status span', stage), live = $('.sr', stage);
     var timers = [], mode = 'bill', auto = true, visible = false, running = false, first = true;

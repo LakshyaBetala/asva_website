@@ -1,0 +1,7 @@
+/* The reading pages (guides, comparisons, terms) carry their own styles. This brings their headings,
+   buttons and accents to the look of the rest of the site. Loaded last. */
+main h1, main h2, .dhero h1, h1, h2 { font-stretch: 88%; font-weight: 800; letter-spacing: -.03em; }
+.btn-p, .dhero .cta-row .btn-p, .navcta { background: #F2B705 !important; color: #14201B !important; border: 0 !important; border-radius: 999px !important; box-shadow: none !important; }
+.btn-p:hover { background: #FFC81F !important; }
+.btn-s, .dhero .cta-row .btn-s { background: transparent !important; color: #E8EFEA !important; border: 0 !important; border-radius: 999px !important; box-shadow: inset 0 0 0 1px rgba(232,239,234,.24) !important; }
+:root { --wa: #7FD6A8 !important; }

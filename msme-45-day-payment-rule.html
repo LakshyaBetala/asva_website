@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><script>document.documentElement.classList.add('js')</script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark"><meta name="theme-color" content="#080f0b">
+<meta name="color-scheme" content="dark"><meta name="theme-color" content="#101814">
 <link rel="icon" type="image/svg+xml" href="/favicon-v3.svg">
 <link rel="icon" type="image/png" sizes="256x256" href="/favicon-v3.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon-v3.png">
@@ -24,15 +24,17 @@
 <meta name="twitter:description" content="The MSME 45-day payment rule: who it protects, interest on late payment, section 43B(h) of the Income-tax Act, MSME Samadhaan, and why traders are not covered.">
 <meta name="twitter:image" content="https://tryasva.com/og.png">
 <link rel="preload" href="/assets/fonts/anek-latin-75-100.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/design/tokens.css?v=2">
-<link rel="stylesheet" href="/assets/chrome.css?v=2">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/design/tokens.css?v=9">
+<link rel="stylesheet" href="/assets/chrome.css?v=9">
 <style>
 :root{
- --bg:#080f0b;--paper:#0f1f18;--ink:#edf4ef;--dark:#050b08;
- --muted:#9fb6a8;--faint:#6b8177;
- --accent:#22c55e;--accent-d:#16a34a;--wash:rgba(34,197,94,.10);--wa:#25d366;
+ --bg:#101814;--paper:#17221C;--ink:#E8EFEA;--dark:#0B120E;
+ --muted:#A3B5AA;--faint:#7F9388;
+ --accent:#7FD6A8;--accent-d:#7FD6A8;--wash:rgba(127,214,168,.10);--wa:#25d366;
  --line:rgba(255,255,255,.08);--hair:rgba(255,255,255,.08);
- --mono:"Plex Mono",ui-monospace,Consolas,monospace;
+ --mono:"Geist Mono",ui-monospace,Consolas,monospace;
  --sans:"Anek","Segoe UI",system-ui,sans-serif;
  --maxw:1180px;
  --sh:0 8px 28px rgba(0,0,0,.5);--sh-lift:0 18px 46px rgba(0,0,0,.7);
@@ -176,7 +178,7 @@ section{padding:52px 0}
 
 /* Phone mockup */
 .mock{position:relative;width:300px;margin:0 auto}
-.mock .halo{position:absolute;inset:-14px;background:radial-gradient(closest-side,rgba(22,163,74,.35),transparent);
+.mock .halo{position:absolute;inset:-14px;background:radial-gradient(closest-side,rgba(127,214,168,.35),transparent);
   filter:blur(24px);animation:glow 3.4s ease-in-out infinite}
 .mock .phone{position:relative;background:var(--dark);border:3px solid var(--ink);border-radius:38px;
   padding:12px;box-shadow:0 26px 60px rgba(12,26,16,.28);animation:floaty 5s ease-in-out infinite}
@@ -229,8 +231,8 @@ section{padding:52px 0}
 
 /* Pricing */
 .plan{display:flex;flex-direction:column}
-.plan.best{border-color:var(--accent);box-shadow:0 8px 26px rgba(22,163,74,.26)}
-.plan.best:hover{box-shadow:0 14px 34px rgba(22,163,74,.30)}
+.plan.best{border-color:var(--accent);box-shadow:0 8px 26px rgba(127,214,168,.26)}
+.plan.best:hover{box-shadow:0 14px 34px rgba(127,214,168,.30)}
 .tag{font-family:var(--mono);font-size:.66rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
   color:var(--accent-d);height:16px;margin-bottom:6px}
 .plan .name{font-weight:900;font-size:1.15rem}
@@ -367,22 +369,22 @@ a:focus-visible,.btn:focus-visible,.buy:focus-visible,.navcta:focus-visible,summ
 .card .cico{margin-bottom:8px}
 
 /* ============= v3 dark-theme cascade ============= */
-.promo.v3{background:#050e08;color:#e6f4ec;padding:10px 14px;border-bottom:1px solid rgba(37,211,102,.28);font-size:.86rem;line-height:1.4}
+.promo.v3{background:#050e08;color:#e6f4ec;padding:10px 14px;border-bottom:1px solid rgba(127,214,168,.28);font-size:.86rem;line-height:1.4}
 .promo.v3 .wrap{gap:12px;align-items:center;line-height:1.4}
-.promo.v3 .tag{display:inline-flex;align-items:center;height:20px;line-height:1;background:transparent;color:var(--wa);border:1px solid rgba(37,211,102,.4);padding:0 9px;font-size:.66rem;letter-spacing:.14em;border-radius:6px}
+.promo.v3 .tag{display:inline-flex;align-items:center;height:20px;line-height:1;background:transparent;color:var(--wa);border:1px solid rgba(127,214,168,.4);padding:0 9px;font-size:.66rem;letter-spacing:.14em;border-radius:6px}
 .promo.v3 > .wrap > span:not(.tag):not(.go){color:#e6f4ec}
 .promo.v3 b{color:#fff;font-weight:700}
-.promo.v3 .go{color:var(--wa);text-decoration:none;border-bottom:1px solid rgba(37,211,102,.5);padding-bottom:1px}
+.promo.v3 .go{color:var(--wa);text-decoration:none;border-bottom:1px solid rgba(127,214,168,.5);padding-bottom:1px}
 .promo.v3:hover .go{color:#fff;border-bottom-color:#fff}
-body{background:var(--bg);color:var(--ink);background-image:radial-gradient(1200px 500px at 90% -10%, rgba(37,211,102,.06), transparent 60%),radial-gradient(900px 500px at 10% 110%, rgba(37,211,102,.04), transparent 60%)}
+body{background:var(--bg);color:var(--ink);background-image:radial-gradient(1200px 500px at 90% -10%, rgba(127,214,168,.06), transparent 60%),radial-gradient(900px 500px at 10% 110%, rgba(127,214,168,.04), transparent 60%)}
 .card{background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01));border:1px solid rgba(255,255,255,.08)}
-.card:hover{border-color:rgba(37,211,102,.4);background:linear-gradient(180deg, rgba(37,211,102,.05), rgba(255,255,255,.02))}
+.card:hover{border-color:rgba(127,214,168,.4);background:linear-gradient(180deg, rgba(127,214,168,.05), rgba(255,255,255,.02))}
 .card p{color:var(--muted)}.card h3{color:var(--ink)}
-.svgico{background:rgba(37,211,102,.10);border-color:rgba(37,211,102,.24);color:var(--wa)}
-.btn-p{background:var(--wa);color:#062416;box-shadow:0 10px 28px rgba(37,211,102,.24)}
+.svgico{background:rgba(127,214,168,.10);border-color:rgba(127,214,168,.24);color:var(--wa)}
+.btn-p{background:var(--wa);color:#062416;box-shadow:0 10px 28px rgba(127,214,168,.24)}
 .btn-p:hover{background:#4be089;color:#062416}
 .btn-s{background:rgba(255,255,255,.04);color:var(--ink);border-color:rgba(255,255,255,.14)}
-.btn-s:hover{border-color:var(--wa);background:rgba(37,211,102,.06)}
+.btn-s:hover{border-color:var(--wa);background:rgba(127,214,168,.06)}
 .sechead h2{color:var(--ink)}.sechead p{color:var(--muted)}
 h1,h2,h3{color:var(--ink)}
 .hl{color:var(--wa);background:none;padding:0}
@@ -392,8 +394,8 @@ h1,h2,h3{color:var(--ink)}
 .compare tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
 .compare td.c{color:var(--faint)}
 .compare td[style*="font-weight:600"]{color:var(--ink) !important}
-.badge{background:rgba(37,211,102,.10);border-color:rgba(37,211,102,.4);color:var(--wa)}
-.band{background:linear-gradient(180deg,#0c1a12,#050b08);border:1px solid rgba(37,211,102,.28);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.badge{background:rgba(127,214,168,.10);border-color:rgba(127,214,168,.4);color:var(--wa)}
+.band{background:linear-gradient(180deg,#0c1a12,#050b08);border:1px solid rgba(127,214,168,.28);box-shadow:0 30px 80px rgba(0,0,0,.5)}
 .band .eyebrow{color:var(--wa)}.band h2{color:#fff}.band p{color:var(--muted)}
 footer.ft{border-top-color:rgba(255,255,255,.1)}
 .ft .brand p{color:var(--muted)}.ft .col .h{color:var(--ink)}
@@ -411,26 +413,26 @@ footer.ft{border-top-color:rgba(255,255,255,.1)}
 .navlinks a{border-bottom:0 !important;padding:8px 14px;border-radius:10px;
   transition:color .16s, background .16s, border-color .16s}
 .navlinks a:hover{background:rgba(255,255,255,.04);color:var(--ink)}
-.navlinks a.on{background:rgba(37,211,102,.10);color:var(--wa) !important;
-  border:1px solid rgba(37,211,102,.28);padding:7px 13px}
+.navlinks a.on{background:rgba(127,214,168,.10);color:var(--wa) !important;
+  border:1px solid rgba(127,214,168,.28);padding:7px 13px}
 .navcta{margin-left:22px !important;display:inline-flex !important;align-items:center !important;
   gap:8px !important;padding:9px 16px !important;border-radius:11px !important;
   background:var(--wa) !important;color:#062416 !important;
-  box-shadow:0 10px 26px rgba(37,211,102,.32) !important;
+  box-shadow:0 10px 26px rgba(127,214,168,.32) !important;
   border:1px solid rgba(255,255,255,.10) !important;
   transition:transform .16s, box-shadow .16s !important}
 .navcta:hover{transform:translateY(-1px);
-  box-shadow:0 14px 32px rgba(37,211,102,.42) !important;color:#062416 !important}
+  box-shadow:0 14px 32px rgba(127,214,168,.42) !important;color:#062416 !important}
 .navcta::before{content:"↓";font-family:var(--mono);font-weight:800;font-size:.95rem;
   line-height:1;display:inline-block;transform:translateY(-1px)}
 
 /* ============= v4: status-bar promo + floating pill nav ============= */
 .promo.v3{position:relative;padding:0 !important;height:36px;display:block;
   background:linear-gradient(180deg, #050e08, #030805);
-  border-bottom:1px solid rgba(37,211,102,.22);
+  border-bottom:1px solid rgba(127,214,168,.22);
   font-family:var(--mono);overflow:hidden;line-height:1 !important}
 .promo.v3::before{content:"";position:absolute;inset:0;pointer-events:none;
-  background:radial-gradient(600px 30px at 50% 100%, rgba(37,211,102,.14), transparent 60%)}
+  background:radial-gradient(600px 30px at 50% 100%, rgba(127,214,168,.14), transparent 60%)}
 .promo.v3 .wrap{max-width:none !important;padding:0 !important;display:flex;
   align-items:stretch;height:100%;gap:0;line-height:1 !important;position:relative}
 .promo.v3 .seg{display:inline-flex;align-items:center;gap:9px;padding:0 18px;
@@ -439,13 +441,13 @@ footer.ft{border-top-color:rgba(255,255,255,.1)}
 .promo.v3 .seg.live{color:var(--wa);text-transform:uppercase;font-weight:800;letter-spacing:.16em;
   padding-left:22px;padding-right:18px}
 .promo.v3 .seg.live::before{content:"";width:8px;height:8px;background:var(--wa);border-radius:50%;
-  box-shadow:0 0 12px rgba(37,211,102,.7);animation:pulseDot 1.8s ease-out infinite;flex:none}
+  box-shadow:0 0 12px rgba(127,214,168,.7);animation:pulseDot 1.8s ease-out infinite;flex:none}
 .promo.v3 .seg .l{opacity:.55;font-size:.62rem;text-transform:uppercase;letter-spacing:.16em;margin-right:2px}
 .promo.v3 .seg .v{color:#e6f4ec;font-weight:700;font-size:.74rem;letter-spacing:.02em}
 .promo.v3 .seg .v b{color:var(--wa);font-weight:800}
 .promo.v3 .seg.cta{margin-left:auto;border-right:0;color:var(--wa);font-weight:800;
   text-transform:uppercase;letter-spacing:.16em;font-size:.7rem;padding-right:22px;
-  background:linear-gradient(90deg, transparent, rgba(37,211,102,.12))}
+  background:linear-gradient(90deg, transparent, rgba(127,214,168,.12))}
 .promo.v3 .seg.cta::after{content:"→";margin-left:2px;transition:transform .18s;
   font-family:var(--mono);font-weight:800;font-size:.86rem}
 .promo.v3:hover .seg.cta::after{transform:translateX(4px)}
@@ -465,15 +467,15 @@ header.nav .row{height:60px;
   backdrop-filter:blur(22px) saturate(140%);-webkit-backdrop-filter:blur(22px) saturate(140%);
   border:1px solid rgba(255,255,255,.08);
   border-radius:18px;padding:0 8px 0 20px;
-  box-shadow:0 16px 44px rgba(0,0,0,.5),0 0 0 1px rgba(37,211,102,.05),inset 0 1px 0 rgba(255,255,255,.05);
+  box-shadow:0 16px 44px rgba(0,0,0,.5),0 0 0 1px rgba(127,214,168,.05),inset 0 1px 0 rgba(255,255,255,.05);
   position:relative;overflow:hidden}
 header.nav .row::before{content:"";position:absolute;left:-40%;top:0;width:80%;height:100%;
-  background:linear-gradient(90deg, transparent, rgba(37,211,102,.06), transparent);
+  background:linear-gradient(90deg, transparent, rgba(127,214,168,.06), transparent);
   animation:navSheen 9s linear infinite;pointer-events:none}
 @keyframes navSheen{0%{transform:translateX(0)}100%{transform:translateX(200%)}}
 header.nav .logo,header.nav .navlinks{position:relative;z-index:1}
-.navlinks a.on{background:rgba(37,211,102,.14);color:#fff !important;
-  border-color:rgba(37,211,102,.4);box-shadow:0 0 20px rgba(37,211,102,.15)}
+.navlinks a.on{background:rgba(127,214,168,.14);color:#fff !important;
+  border-color:rgba(127,214,168,.4);box-shadow:0 0 20px rgba(127,214,168,.15)}
 
 /* Nav v5: smaller pill + LIVE chip */
 header.nav{margin-bottom:-64px}
@@ -487,14 +489,14 @@ header.nav .logo .mark{width:26px;height:26px}
 .navcta{padding:7px 14px !important;border-radius:999px !important;margin-left:8px !important;font-size:.84rem !important}
 .navcta::before{font-size:.86rem}
 .navlive{display:inline-flex !important;align-items:center;gap:7px;padding:5px 11px !important;
-  border-radius:999px !important;background:rgba(37,211,102,.08) !important;
-  border:1px solid rgba(37,211,102,.28) !important;color:var(--wa) !important;
+  border-radius:999px !important;background:rgba(127,214,168,.08) !important;
+  border:1px solid rgba(127,214,168,.28) !important;color:var(--wa) !important;
   font-family:var(--mono);font-size:.62rem !important;letter-spacing:.14em !important;
   text-transform:uppercase;font-weight:800;margin-left:10px !important;
   transition:background .16s;text-decoration:none}
-.navlive:hover{background:rgba(37,211,102,.14) !important;color:var(--wa) !important}
+.navlive:hover{background:rgba(127,214,168,.14) !important;color:var(--wa) !important}
 .navlive .d{width:6px;height:6px;border-radius:50%;background:var(--wa);
-  box-shadow:0 0 10px rgba(37,211,102,.6);animation:pulseDot 1.8s ease-out infinite;flex:none}
+  box-shadow:0 0 10px rgba(127,214,168,.6);animation:pulseDot 1.8s ease-out infinite;flex:none}
 .navlive b{color:#fff;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:.02em}
 @media(max-width:900px){.navlive{display:none !important}}
 
@@ -560,7 +562,7 @@ header.nav .logo .mark{width:26px;height:26px}
 /* ===== product mockups 2: chat + payments ===== */
 .pm-chat .pm-b{display:flex;flex-direction:column;gap:9px;background:var(--dark)}
 .pm-chat .bx{max-width:84%;font-size:.86rem;line-height:1.45;padding:9px 12px;border-radius:13px}
-.pm-chat .bx.out{align-self:flex-end;background:var(--wash);border:1px solid rgba(34,197,94,.28);color:var(--ink);border-bottom-right-radius:4px}
+.pm-chat .bx.out{align-self:flex-end;background:var(--wash);border:1px solid rgba(127,214,168,.28);color:var(--ink);border-bottom-right-radius:4px}
 .pm-chat .bx.in{align-self:flex-start;background:var(--paper);border:1px solid var(--hair);color:var(--ink);border-bottom-left-radius:4px}
 .pm-chat .bx .mt{display:block;margin-top:5px;font-family:var(--mono);font-size:.62rem;color:var(--faint)}
 .pm-pay .row{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--hair)}
@@ -649,16 +651,17 @@ header.nav.tuck{transform:translateY(-150%)}
     border-top:1px solid rgba(255,255,255,.07);margin-top:8px;padding-top:8px}
 }
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tryasva.com/"}, {"@type": "ListItem", "position": 2, "name": "MSME 45-day payment rule", "item": "https://tryasva.com/msme-45-day-payment-rule"}]}, {"@type": "Article", "headline": "The MSME 45-day payment rule: who it protects, and who it does not", "description": "The MSME 45-day payment rule: who it protects, interest on late payment, section 43B(h) of the Income-tax Act, MSME Samadhaan, and why traders are not covered.", "datePublished": "2026-11-27", "dateModified": "2026-11-27", "inLanguage": "en-IN", "mainEntityOfPage": "https://tryasva.com/msme-45-day-payment-rule", "author": {"@type": "Person", "@id": "https://www.almmatix.in/lakshya-betala#person", "name": "Lakshya Betala", "url": "https://www.almmatix.in/lakshya-betala"}, "publisher": {"@type": "Organization", "@id": "https://tryasva.com/#org", "name": "ASVA", "url": "https://tryasva.com", "parentOrganization": {"@type": "Organization", "@id": "https://www.almmatix.in/#org", "name": "Almmatix", "url": "https://www.almmatix.in/"}}, "image": "https://tryasva.com/og.png"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does the 45-day rule apply to traders?", "acceptedAnswer": {"@type": "Answer", "text": "No. Wholesale and retail traders registered on Udyam get priority-sector lending benefits only. The delayed-payment protection is for micro and small manufacturers and service providers."}}, {"@type": "Question", "name": "What if there is no written agreement?", "acceptedAnswer": {"@type": "Answer", "text": "Then the buyer must pay within 15 days of accepting the goods or services."}}, {"@type": "Question", "name": "What interest can a supplier claim?", "acceptedAnswer": {"@type": "Answer", "text": "Compound interest with monthly rests at three times the bank rate notified by the Reserve Bank of India, from the date payment fell due."}}, {"@type": "Question", "name": "Does section 43B(h) cover medium enterprises?", "acceptedAnswer": {"@type": "Answer", "text": "No. It covers amounts owed to micro and small enterprises, not medium ones."}}, {"@type": "Question", "name": "Where does a supplier file a complaint?", "acceptedAnswer": {"@type": "Answer", "text": "With the Micro and Small Enterprises Facilitation Council, through the MSME Samadhaan portal."}}]}]}</script>
+<link rel="stylesheet" href="/assets/older-pages.css?v=1">
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="sitebar is-night">
+<header class="sitebar">
   <div class="sitebar-in">
-    <a class="lockup" href="/" aria-label="ASVA home"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#1D2C25"/><path d="M26.5 37.5L46 70l27-44.5" fill="none" stroke="#F2B705" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg><span>asva</span></a>
-    <button class="sitebar-menu" type="button" aria-expanded="false" aria-controls="sitenav">Menu</button>
+    <a class="asva-wm" href="/" aria-label="ASVA home"><span aria-hidden="true">as</span><svg viewBox="0 -8 78 80" aria-hidden="true"><path d="M8 14l26 50 36-62" fill="none" stroke="#F2B705" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/></svg><span aria-hidden="true">a</span></a>
     <nav class="sitebar-nav" id="sitenav" aria-label="Main">
-      <a href="/voice">Tally Voice</a><a href="/#get-paid">Get paid</a><a href="/pricing">Pricing</a><a href="/faq">FAQ</a><a href="/download">Download</a>
-      <a class="sitebar-cta" href="https://app.tryasva.com/start">Start free</a>
+      <a href="/voice">Tally Voice</a><a href="/#story">Get paid</a><a href="/pricing">Pricing</a><a href="/faq">FAQ</a>
     </nav>
+    <a class="sitebar-get" href="/download"><i><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.500 7L8 10.500 11.500 7M2.500 13.500h11"/></svg></i><span>Download<span> for Windows</span></span></a>
+    <button class="sitebar-menu" type="button" aria-expanded="false" aria-controls="sitenav">Menu</button>
   </div>
 </header>
 <script>(function(){var els=document.querySelectorAll('[data-countdown]');if(!els.length)return;var t=new Date(els[0].getAttribute('data-countdown')).getTime();function tk(){var ms=t-Date.now();var d=Math.floor(ms/86400000);els.forEach(function(el){el.textContent=ms<0?'ended':d+'d';});}tk();setInterval(tk,60000);})();</script>
@@ -699,23 +702,12 @@ header.nav.tuck{transform:translateY(-150%)}
 </div></main><footer class="sitefoot">
   <div class="sitefoot-in">
     <div class="sitefoot-top">
-      <div>
-        <a class="wordmark" href="/" aria-label="ASVA home">as<svg viewBox="0 -8 78 80" aria-hidden="true"><path d="M8 14l26 50 36-62" fill="none" stroke="#F2B705" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/></svg>a</a>
-        <p>Speak the bill and Tally types it. Then get paid, with reminders that cost nothing by email.</p>
-      </div>
-      <div class="sitefoot-cols">
-        <nav aria-labelledby="f-product"><h2 id="f-product">Product</h2><ul>
-          <li><a href="/voice">Tally Voice</a></li><li><a href="/#get-paid">Getting paid</a></li><li><a href="/pricing">Pricing</a></li>
-          <li><a href="/download">Download for Windows</a></li><li><a href="/guide">Setup guide</a></li><li><a href="/faq">FAQ</a></li></ul></nav>
-        <nav aria-labelledby="f-read"><h2 id="f-read">Read</h2><ul>
-          <li><a href="/tallyprime-whatsapp-reminders">Tally WhatsApp reminders</a></li><li><a href="/stuck-payments">Customers not paying</a></li>
-          <li><a href="/payment-reminder-templates">Reminder templates</a></li><li><a href="/msme-45-day-payment-rule">MSME 45-day rule</a></li>
-          <li><a href="/compare">Compare</a></li><li><a href="/free-report">Free Money Stuck Report</a></li></ul></nav>
-        <nav aria-labelledby="f-talk"><h2 id="f-talk">Talk to a person</h2><ul>
-          <li><a href="https://wa.me/919344110272?text=Hi%2C%20I%20have%20a%20question%20about%20ASVA.">WhatsApp +91 93441 10272</a></li>
-          <li><a href="mailto:almmatix@gmail.com">almmatix@gmail.com</a></li><li><a href="/partners">For Tally partners</a></li>
-          <li><a href="/privacy">Privacy</a></li><li><a href="/terms">Terms</a></li></ul></nav>
-      </div>
+      <p class="sitefoot-mark"><a class="asva-wm" href="/" aria-label="ASVA home"><span aria-hidden="true">as</span><svg viewBox="0 -8 78 80" aria-hidden="true"><path d="M8 14l26 50 36-62" fill="none" stroke="#F2B705" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/></svg><span aria-hidden="true">a</span></a><span class="by">by Almmatix</span></p>
+      <nav class="sitefoot-links" aria-label="Footer">
+        <a href="/voice">Tally Voice</a><a href="/pricing">Pricing</a><a href="/download">Download for Windows</a><a href="/how-it-works">How it works</a><a href="/features">Features</a><a href="/faq">FAQ</a><a href="/guide">Setup guide</a><a href="/free-report">Free report</a><a href="/compare">Compare</a><a href="/tallyprime-whatsapp-reminders">WhatsApp reminders</a><a href="/stuck-payments">Stuck payments</a><a href="/msme-45-day-payment-rule">MSME 45-day rule</a><a href="/payment-reminder-templates">Reminder templates</a><a href="/use-cases">Use cases</a><a href="/partners">For Tally partners</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a>
+      </nav>
+      <div class="sitefoot-talk"><p>Talk to a person</p>
+        <a href="https://wa.me/919344110272?text=Hi%2C%20I%20have%20a%20question%20about%20ASVA.">WhatsApp +91 93441 10272</a><a href="mailto:almmatix@gmail.com">almmatix@gmail.com</a></div>
     </div>
     <p class="sitefoot-base"><span>All prices are in Indian rupees, plus GST.</span><span>&copy; 2026 <a href="https://www.almmatix.in/">Almmatix</a>. ASVA is an Almmatix product.</span></p>
   </div>
@@ -751,5 +743,5 @@ els.forEach(function(e){io.observe(e)});})();
   },{passive:true});
 })();
 </script>
-<script src="/assets/chrome.js?v=2" defer></script>
+<script src="/assets/chrome.js?v=9" defer></script>
 </body></html>
