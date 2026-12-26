@@ -1,4 +1,6 @@
-# tryasva.com
+# ASVA website
+
+[Compare](compare.html) · [FAQ](faq.html) · [Download page](download.html)
 
 Static site for tryasva.com, served by Cloudflare Pages (project `asva`).
 
